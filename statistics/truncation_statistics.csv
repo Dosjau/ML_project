@@ -1,0 +1,6 @@
+Context limit,Reviews exceeding limit,Percentage affected
+512,3513,14.052000000000001
+1024,514,2.056
+2048,4,0.016
+4096,0,0.0
+8192,0,0.0

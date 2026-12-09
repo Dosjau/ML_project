@@ -1,0 +1,4 @@
+,Naive Bayes,DistilBERT,ModernBERT
+Naive Bayes,1.0,0.85196,0.88072
+DistilBERT,0.85196,1.0,0.91916
+ModernBERT,0.88072,0.91916,1.0

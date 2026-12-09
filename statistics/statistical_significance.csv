@@ -1,0 +1,4 @@
+Model A,Model B,Only A correct,Only B correct,Difference (pp),CI lower (pp),CI upper (pp),p-value,Adjusted p-value,Significant
+Naive Bayes,DistilBERT,1673,2028,-1.42,-1.908,-0.944,5.7711523555503155e-09,1.7313457066650946e-08,True
+Naive Bayes,ModernBERT,885,2097,-4.848,-5.288,-4.42,4.1312539358675525e-112,1.2393761807602658e-111,True
+DistilBERT,ModernBERT,582,1439,-3.428,-3.78,-3.084,2.2428358220107046e-83,6.728507466032115e-83,True

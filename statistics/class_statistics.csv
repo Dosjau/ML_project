@@ -1,0 +1,4 @@
+,Negative accuracy,Positive accuracy
+Naive Bayes,0.91032,0.84264
+DistilBERT,0.91944,0.86192
+ModernBERT,0.94552,0.9044

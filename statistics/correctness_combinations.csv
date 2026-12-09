@@ -1,0 +1,9 @@
+naive_correct,bert_correct,modernbert_correct,Count,Percentage
+False,False,False,718,2.872
+False,False,True,342,1.368
+False,True,False,273,1.092
+False,True,True,1755,7.02
+True,False,False,576,2.304
+True,False,True,1097,4.388
+True,True,False,309,1.236
+True,True,True,19930,79.72
