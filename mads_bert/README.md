@@ -8,7 +8,7 @@
 
 ## Inference (`main_jupyter.ipynb`)
 
-Needs a CUDA GPU plus `transformers` and `torch` in addition to `naive_bayes/requirements.txt`.
+Needs a GPU (CUDA, or `device="mps"` on a Mac). All packages are in the root `requirements.txt`.
 
 - Re-trains Naive Bayes (same code as `naive_bayes/main.py`).
 - Downloads [`distilbert-base-uncased-finetuned-sst-2-english`](https://huggingface.co/distilbert/distilbert-base-uncased-finetuned-sst-2-english) to `models/` and predicts the test set (fp16, truncation at 512 tokens). Word and BERT-token lengths are also recorded.

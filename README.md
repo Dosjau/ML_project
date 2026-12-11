@@ -13,7 +13,7 @@ Key findings: all pairwise differences are significant (McNemar, Bonferroni-corr
 
 ## Layout
 
-    naive_bayes/     main.py: data loading, cleaning, split, baseline, Naive Bayes + requirements.txt
+    naive_bayes/     main.py: data loading, cleaning, split, baseline, Naive Bayes
     mads_bert/       Notebooks: transformer inference and the full comparative analysis (see its README)
     statistics/      CSV output of the analysis: metrics, significance tests, error subsets (~118 MB)
     figures/         PDF plots produced by the analysis notebook
@@ -26,9 +26,9 @@ Key findings: all pairwise differences are significant (McNemar, Bonferroni-corr
 
 ## Naive Bayes
 
-Developed with Python 3.13. From the project root:
+Requires Python 3.11 or newer (developed with 3.13). From the project root:
 
-    python -m pip install -r naive_bayes/requirements.txt
+    python -m pip install -r requirements.txt
     python naive_bayes/main.py
 
 The dataset ([stanfordnlp/imdb](https://huggingface.co/datasets/stanfordnlp/imdb)) is downloaded from Hugging Face automatically, so an internet connection is required.
