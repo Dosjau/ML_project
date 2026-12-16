@@ -9,11 +9,11 @@ from sklearn.metrics import accuracy_score
 
 def test_model_parameters():
     # Test different alpha values for MultinomialNB and BernoulliNB
-    alphas = [0.01, 0.1, 0.3, 1.0, 3.0]
+    alphas = [0.3]
     results = []
 
     for alpha in alphas:
-        multinomial_model = make_pipeline(CountVectorizer(ngram_range=(1, 3), binary=True), MultinomialNB(alpha=alpha))
+        multinomial_model = make_pipeline(CountVectorizer(ngram_range=(1, 3), binary=False), MultinomialNB(alpha=alpha))
         multinomial_model.fit(text_training_data, label_training_data)
         multinomial_predictions = multinomial_model.predict(text_validation_data)
         multinomial_accuracy = accuracy_score(label_validation_data, multinomial_predictions)
@@ -70,9 +70,8 @@ else:
     naive_baseline_prediction = np.zeros(len(df_test))
 
 #To avoid running the model parameter testing every time, we comment out the following line after the first run and use the best model found.
-#test_model_parameters()
+test_model_parameters()
 
 #Create the best model pipeline, on both the training and validation data
 naive_bayes_model = make_pipeline(CountVectorizer(ngram_range=(1, 3), binary=True), MultinomialNB(alpha=0.3))
 naive_bayes_model.fit(df['text'], df['label'])
-
