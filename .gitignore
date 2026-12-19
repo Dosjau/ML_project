@@ -1,4 +1,11 @@
-/models
-/venv
-/figures
+/models/
+/venv/
+/figures/
 .DS_Store
+.vscode/
+
+# Intermediate predictions
+/with_bert_preds
+/with_bert_and_naive.csv
+/modernbert_progress.csv
+/all_models_analyzed.csv
